@@ -8,7 +8,7 @@
 
 4. Add the following packages to your environment
 
-   '''
+   ```
     uv add \
     "livekit-agents[openai]~=1.2" \
     "livekit-plugins-noise-cancellation~=0.2" \
@@ -17,7 +17,7 @@
     uv add "livekit-agents[silero]~=1.2"
     uv run agent.py download-files
     uv add "livekit-agents[deepgram]~=1.2"
-    '''
+    ```
 
 6. uv run agent.py download-files
 
