@@ -1,0 +1,70 @@
+[
+  {
+    "nct_id": "NCT06541834",
+    "official_title": "Predicting the Risk of Diabetic Neurodegenerative Disorders by Artificial Intelligence Tools Based on Retinal Imaging-DINEURET (PNRR-MCNT2-2023-12378367)",
+    "conditions": ["Diabetes Mellitus", "Cognitive Impairment"],
+    "keywords": [],
+    "eligibility": {
+      "gender": "ALL",
+      "min_age": "45 Years",
+      "max_age": "N/A"
+    }
+  },
+  {
+    "nct_id": "NCT07177404",
+    "official_title": "Surveying Experiences and Lifestyle Effects in Choosing Technology and Hybrid Closed Loop in Type 1 Diabetes",
+    "conditions": ["Diabetes Mellitus", "Type 1 Diabetes Mellitus"],
+    "keywords": [
+      "Diabetes mellitus",
+      "Type 1 Diabetes Mellitus",
+      "Hybrid Closed Loop",
+      "Automated Insulin Delivery",
+      "Patient survey",
+      "Survey"
+    ],
+    "eligibility": {
+      "gender": "ALL",
+      "min_age": "18 Years",
+      "max_age": "N/A"
+    }
+  },
+  {
+    "nct_id": "NCT05867017",
+    "official_title": "Long-Term Sequelae of SARS-COV-2 Infection: Diabetes Mellitus",
+    "conditions": ["COVID-19", "Diabetes Mellitus"],
+    "keywords": [
+      "Glycemic control",
+      "Long term medical effects of COVID-19",
+      "Blood glucose control",
+      "Insulin sensitivity"
+    ],
+    "eligibility": {
+      "gender": "ALL",
+      "min_age": "18 Years",
+      "max_age": "75 Years"
+    }
+  },
+  {
+    "nct_id": "NCT04959552",
+    "official_title": "FreeStyle Libre 2 Flash Glucose Monitoring System Intervention Phase Study- FreeStyle Libre 2",
+    "conditions": ["Diabetes Mellitus"],
+    "keywords": [],
+    "eligibility": {
+      "gender": "ALL",
+      "min_age": "4 Years",
+      "max_age": "30 Years"
+    }
+  },
+  {
+    "nct_id": "NCT06822218",
+    "official_title": "High Tone Power Therapy Versus Transcutanuoselectrical Nerve Stimulation on Polyneuropathic Pain in Diabetic Patients",
+    "conditions": ["Diabetes Mellitus"],
+    "keywords": [],
+    "eligibility": {
+      "gender": "MALE",
+      "min_age": "50 Years",
+      "max_age": "60 Years"
+    }
+  }
+]
+
